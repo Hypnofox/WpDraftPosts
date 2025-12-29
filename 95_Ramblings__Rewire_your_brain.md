@@ -1,0 +1,3 @@
+# Ramblings: Rewire your brain
+
+<!-- wp:paragraph -->\n<p>The power of neuroplasticity is not merely in the science behind the fact that we can rewire our brains into a new reality. Positive affirmation is great, but it can still leave you wondering what this is all for. No. The true power of neuroplasticity is undeniably built on the Creator of science and the fact that we can rewire our brain on Truth, on Redemption, on Freedom.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Anger is a symptom of the limbic system.<br></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p></p>\n<!-- /wp:paragraph -->
